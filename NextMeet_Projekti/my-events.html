@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <!-- Meta të dhënat dhe titulli i faqes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngjarjet e Mia - NextMeet</title>
+
+    <!-- Lidhjet me fontet dhe stilimet kryesore -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigacioni i sipërm -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="NextMeet" style="height: 45px;">
+                </a>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div
+                        style="height: 40px; width: 40px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        Eron</div>
+                    <span style="font-weight: 500;">Përdorues</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menyja anësore -->
+    <div class="sidebar">
+        <div style="padding: 1rem 0;">
+            <a href="dashboard.html" class="sidebar-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span class="sidebar-text">Paneli Kryesor</span>
+            </a>
+            <a href="create-event.html" class="sidebar-link">
+                <i data-lucide="plus-circle"></i>
+                <span class="sidebar-text">Krijo Event</span>
+            </a>
+            <a href="categories.html" class="sidebar-link">
+                <i data-lucide="compass"></i>
+                <span class="sidebar-text">Shiko Eventet</span>
+            </a>
+            <a href="my-events.html" class="sidebar-link active">
+                <i data-lucide="calendar"></i>
+                <span class="sidebar-text">Eventet e Mia</span>
+            </a>
+            <a href="my-tickets.html" class="sidebar-link">
+                <i data-lucide="ticket"></i>
+                <span class="sidebar-text">Biletat</span>
+            </a>
+            <a href="social.html" class="sidebar-link">
+                <i data-lucide="users"></i>
+                <span class="sidebar-text">Komuniteti</span>
+            </a>
+            <a href="analytics.html" class="sidebar-link">
+                <i data-lucide="bar-chart-3"></i>
+                <span class="sidebar-text">Analitika</span>
+            </a>
+            <a href="settings.html" class="sidebar-link">
+                <i data-lucide="settings"></i>
+                <span class="sidebar-text">Cilësimet</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Përmbajtja kryesore me listën e eventeve të krijuara -->
+    <main class="main-content">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <div>
+                <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Ngjarjet e Mia</h1>
+                <p style="color: var(--text-gray);">Menaxho eventet që keni krijuar</p>
+            </div>
+            <a href="create-event.html" class="btn btn-primary">
+                <i data-lucide="plus"></i> Krijo Ngjarje të Re
+            </a>
+        </div>
+
+        <!-- Grid-i i eventeve të mia -->
+        <div class="grid grid-3">
+            <!-- Karta e një eventi specifik -->
+            <div class="card">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                    <div
+                        style="font-size: 2rem; background: rgba(255,255,255,0.05); padding: 0.5rem; border-radius: 0.75rem;">
+                        🎸</div>
+                    <span
+                        style="background: rgba(34, 197, 94, 0.1); color: #22c55e; padding: 0.25rem 0.75rem; border-radius: 1rem; font-size: 0.75rem; font-weight: bold;">Aktive</span>
+                </div>
+                <h3 style="margin-bottom: 0.5rem;">Koncert Live: Rock Night</h3>
+                <p style="color: var(--text-gray); font-size: 0.875rem; margin-bottom: 1.5rem;">Një natë e paharrueshme
+                    me bende lokale dhe muzikë rock.</p>
+
+                <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.5rem;">
+                    <div
+                        style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-gray); font-size: 0.875rem;">
+                        <i data-lucide="calendar-days" style="width: 16px;"></i> 25 Dhjetor 2025
+                    </div>
+                    <div
+                        style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-gray); font-size: 0.875rem;">
+                        <i data-lucide="map-pin" style="width: 16px;"></i> Sheshi Zahir Pajaziti
+                    </div>
+                </div>
+
+                <!-- Butonat për menaxhimin e eventit -->
+                <div style="display: flex; gap: 0.5rem; padding-top: 1rem; border-top: 1px solid var(--border-white);">
+                    <button onclick="alert('Shiko detajet...')" class="btn btn-outline"
+                        style="flex: 1; padding: 0.5rem;"><i data-lucide="eye" style="width: 16px;"></i></button>
+                    <a href="create-event.html" class="btn btn-outline"
+                        style="flex: 2; padding: 0.5rem; justify-content: center;"><i data-lucide="edit"
+                            style="width: 16px;"></i> Ndrysho</a>
+                    <button onclick="if(confirm('A jeni i sigurt?')) this.closest('.card').remove()"
+                        class="btn btn-outline" style="flex: 1; padding: 0.5rem; color: #ef4444;"><i
+                            data-lucide="trash-2" style="width: 16px;"></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

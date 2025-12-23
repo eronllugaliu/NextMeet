@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <!-- Meta të dhënat dhe titulli i faqes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analitika - NextMeet</title>
+
+    <!-- Lidhjet me fontet dhe stilimet kryesore -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigacioni i sipërm -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="NextMeet" style="height: 45px;">
+                </a>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div
+                        style="height: 40px; width: 40px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        Eron</div>
+                    <span style="font-weight: 500;">Përdorues</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menyja anësore -->
+    <div class="sidebar">
+        <div style="padding: 1rem 0;">
+            <a href="dashboard.html" class="sidebar-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span class="sidebar-text">Paneli Kryesor</span>
+            </a>
+            <a href="create-event.html" class="sidebar-link">
+                <i data-lucide="plus-circle"></i>
+                <span class="sidebar-text">Krijo Event</span>
+            </a>
+            <a href="categories.html" class="sidebar-link">
+                <i data-lucide="compass"></i>
+                <span class="sidebar-text">Shiko Eventet</span>
+            </a>
+            <a href="my-events.html" class="sidebar-link">
+                <i data-lucide="calendar"></i>
+                <span class="sidebar-text">Eventet e Mia</span>
+            </a>
+            <a href="my-tickets.html" class="sidebar-link">
+                <i data-lucide="ticket"></i>
+                <span class="sidebar-text">Biletat</span>
+            </a>
+            <a href="social.html" class="sidebar-link">
+                <i data-lucide="users"></i>
+                <span class="sidebar-text">Komuniteti</span>
+            </a>
+            <a href="analytics.html" class="sidebar-link active">
+                <i data-lucide="bar-chart-3"></i>
+                <span class="sidebar-text">Analitika</span>
+            </a>
+            <a href="settings.html" class="sidebar-link">
+                <i data-lucide="settings"></i>
+                <span class="sidebar-text">Cilësimet</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Përmbajtja kryesore me statistika dhe grafikë -->
+    <main class="main-content">
+        <div style="margin-bottom: 2rem;">
+            <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Analitika</h1>
+            <p style="color: var(--text-gray);">Analizo performancën e eventeve tuaja</p>
+        </div>
+
+        <!-- Grid-i i grafikëve dhe demografisë -->
+        <div class="grid grid-2">
+            <!-- Karta e grafikut të shitjeve -->
+            <div class="card">
+                <h3 style="margin-bottom: 2rem;">Shitjet sipas Muajit</h3>
+                <div style="height: 200px; display: flex; align-items: flex-end; gap: 1rem; padding-bottom: 1rem;">
+                    <div style="flex: 1; background: rgba(249, 115, 22, 0.2); height: 40%; border-radius: 4px;"></div>
+                    <div style="flex: 1; background: rgba(249, 115, 22, 0.4); height: 60%; border-radius: 4px;"></div>
+                    <div style="flex: 1; background: rgba(249, 115, 22, 0.6); height: 80%; border-radius: 4px;"></div>
+                    <div style="flex: 1; background: var(--primary); height: 100%; border-radius: 4px;"></div>
+                </div>
+                <div
+                    style="display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-gray);">
+                    <span>Shtator</span><span>Tetor</span><span>Nëntor</span><span>Dhjetor</span>
+                </div>
+            </div>
+
+            <!-- Karta e demografisë së pjesëmarrësve -->
+            <div class="card">
+                <h3 style="margin-bottom: 2rem;">Demografia</h3>
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <div>
+                        <div
+                            style="display: flex; justify-content: space-between; font-size: 0.875rem; margin-bottom: 0.5rem;">
+                            <span style="color: var(--text-gray);">18-24 vjeç</span>
+                            <span style="font-weight: bold;">45%</span>
+                        </div>
+                        <div
+                            style="height: 8px; background: rgba(255,255,255,0.05); border-radius: 4px; overflow: hidden;">
+                            <div style="height: 100%; background: var(--primary); width: 45%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

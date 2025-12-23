@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <!-- Meta të dhënat dhe titulli i faqes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krijo Event - NextMeet</title>
+
+    <!-- Lidhjet me fontet dhe stilimet kryesore -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigacioni i sipërm -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="NextMeet" style="height: 45px;">
+                </a>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div
+                        style="height: 40px; width: 40px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        Eron</div>
+                    <span style="font-weight: 500;">Përdorues</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menyja anësore -->
+    <div class="sidebar">
+        <div style="padding: 1rem 0;">
+            <a href="dashboard.html" class="sidebar-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span class="sidebar-text">Paneli Kryesor</span>
+            </a>
+            <a href="create-event.html" class="sidebar-link active">
+                <i data-lucide="plus-circle"></i>
+                <span class="sidebar-text">Krijo Event</span>
+            </a>
+            <a href="categories.html" class="sidebar-link">
+                <i data-lucide="compass"></i>
+                <span class="sidebar-text">Shiko Eventet</span>
+            </a>
+            <a href="my-events.html" class="sidebar-link">
+                <i data-lucide="calendar"></i>
+                <span class="sidebar-text">Eventet e Mia</span>
+            </a>
+            <a href="my-tickets.html" class="sidebar-link">
+                <i data-lucide="ticket"></i>
+                <span class="sidebar-text">Biletat</span>
+            </a>
+            <a href="social.html" class="sidebar-link">
+                <i data-lucide="users"></i>
+                <span class="sidebar-text">Komuniteti</span>
+            </a>
+            <a href="analytics.html" class="sidebar-link">
+                <i data-lucide="bar-chart-3"></i>
+                <span class="sidebar-text">Analitika</span>
+            </a>
+            <a href="settings.html" class="sidebar-link">
+                <i data-lucide="settings"></i>
+                <span class="sidebar-text">Cilësimet</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Përmbajtja kryesore me formën e krijimit të eventit -->
+    <main class="main-content">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h1 style="font-size: 2rem; margin-bottom: 2rem;">Krijo Event të Ri</h1>
+
+            <!-- Karta që përmban formën e detajuar -->
+            <div class="card">
+                <form
+                    onsubmit="event.preventDefault(); alert('Eventi u krijua me sukses!'); window.location.href='my-events.html';">
+
+                    <div class="form-group">
+                        <label class="form-label">Titulli i Eventit</label>
+                        <input type="text" required class="form-input" placeholder="p.sh. Koncert Rock në Prishtinë">
+                    </div>
+
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">Data</label>
+                            <input type="date" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Ora</label>
+                            <input type="time" required class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Lokacioni</label>
+                        <input type="text" required class="form-input" placeholder="p.sh. Sheshi Zahir Pajaziti">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Përshkrimi</label>
+                        <textarea class="form-input" style="height: 150px; padding: 1rem; resize: none;"
+                            placeholder="Shkruani detajet e eventit..."></textarea>
+                    </div>
+
+
+                    <button type="submit" class="btn btn-primary"
+                        style="width: 100%; height: 3.5rem; justify-content: center; font-size: 1.125rem; margin-top: 2rem;">
+                        Krijo Eventin
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

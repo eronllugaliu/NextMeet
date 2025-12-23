@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <!-- Meta të dhënat dhe titulli i faqes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biletat e Mia - NextMeet</title>
+
+    <!-- Lidhjet me fontet dhe stilimet kryesore -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigacioni i sipërm -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="NextMeet" style="height: 45px;">
+                </a>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div
+                        style="height: 40px; width: 40px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        Eron</div>
+                    <span style="font-weight: 500;">Përdorues</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menyja anësore -->
+    <div class="sidebar">
+        <div style="padding: 1rem 0;">
+            <a href="dashboard.html" class="sidebar-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span class="sidebar-text">Paneli Kryesor</span>
+            </a>
+            <a href="create-event.html" class="sidebar-link">
+                <i data-lucide="plus-circle"></i>
+                <span class="sidebar-text">Krijo Event</span>
+            </a>
+            <a href="categories.html" class="sidebar-link">
+                <i data-lucide="compass"></i>
+                <span class="sidebar-text">Shiko Eventet</span>
+            </a>
+            <a href="my-events.html" class="sidebar-link">
+                <i data-lucide="calendar"></i>
+                <span class="sidebar-text">Eventet e Mia</span>
+            </a>
+            <a href="my-tickets.html" class="sidebar-link active">
+                <i data-lucide="ticket"></i>
+                <span class="sidebar-text">Biletat</span>
+            </a>
+            <a href="social.html" class="sidebar-link">
+                <i data-lucide="users"></i>
+                <span class="sidebar-text">Komuniteti</span>
+            </a>
+            <a href="analytics.html" class="sidebar-link">
+                <i data-lucide="bar-chart-3"></i>
+                <span class="sidebar-text">Analitika</span>
+            </a>
+            <a href="settings.html" class="sidebar-link">
+                <i data-lucide="settings"></i>
+                <span class="sidebar-text">Cilësimet</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Përmbajtja kryesore me listën e biletave të blera -->
+    <main class="main-content">
+        <div style="margin-bottom: 2rem;">
+            <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Biletat e Mia</h1>
+            <p style="color: var(--text-gray);">Shiko biletat tuaja për eventet e ardhshme</p>
+        </div>
+
+        <!-- Grid-i i biletave të mia -->
+        <div class="grid grid-2">
+            <!-- Karta e një bilete me detaje dhe opsione shkarkimi -->
+            <div class="card" style="position: relative; overflow: hidden;">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+                    <div>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Rock Night Concert</h3>
+                        <p style="color: var(--text-gray); font-size: 0.875rem;">25 Dhjetor 2025 • 20:00</p>
+                    </div>
+                    <div
+                        style="background: rgba(249, 115, 22, 0.1); padding: 0.75rem; border-radius: 0.75rem; color: var(--primary);">
+                        <i data-lucide="music"></i>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem;">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.875rem;">
+                        <span style="color: var(--text-gray);">Lloji:</span>
+                        <span style="font-weight: 500;">VIP Access</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.875rem;">
+                        <span style="color: var(--text-gray);">Lokacioni:</span>
+                        <span style="font-weight: 500;">Sheshi Zahir Pajaziti</span>
+                    </div>
+                </div>
+
+                <!-- Butonat për veprime me biletën -->
+                <div style="display: flex; gap: 1rem; padding-top: 1.5rem; border-top: 1px dashed var(--border-white);">
+                    <button onclick="alert('Duke shkarkuar biletën...')" class="btn btn-outline"
+                        style="flex: 1; justify-content: center;">
+                        <i data-lucide="download" style="width: 16px;"></i> Shkarko
+                    </button>
+                    <button onclick="alert('QR Kodi po shfaqet...')" class="btn btn-primary"
+                        style="flex: 1; justify-content: center;">
+                        <i data-lucide="qr-code" style="width: 16px;"></i> Shfaq QR
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

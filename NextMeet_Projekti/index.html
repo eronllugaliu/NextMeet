@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextMeet - Zbuloni Evente</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .hero {
+            padding: 160px 0 100px;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .hero-desc {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            max-width: 650px;
+            margin: 0 auto 3rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .features {
+            padding: 100px 0;
+            background-color: #0F0F0F;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="NextMeet">
+                </a>
+                <div style="display: flex; gap: 2rem; align-items: center;">
+                    <a href="login.html"
+                        style="color: var(--text-gray); text-decoration: none; font-weight: 600;">Hyr</a>
+                    <a href="register.html" class="btn btn-primary">Regjistrohu</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-title">Eventet tuaja të preferuara në një vend.</h1>
+            <p class="hero-desc">Platforma më e thjeshtë për të gjetur dhe organizuar evente në qytetin tuaj. Bashkohu
+                sot!</p>
+            <div style="display: flex; justify-content: center; gap: 1rem;">
+                <a href="register.html" class="btn btn-primary">Fillo tani falas</a>
+                <a href="#features" class="btn btn-outline">Mëso më shumë</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="font-size: 2.5rem;">Cila është vlera jonë?</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card">
+                    <i data-lucide="users" style="color: var(--primary); margin-bottom: 1.5rem;"></i>
+                    <h3 style="margin-bottom: 1rem;">Gjej njerëzit</h3>
+                    <p style="color: var(--text-gray);">Krijo lidhje të reja me persona që ndajnë të njëjtat interesa.
+                    </p>
+                </div>
+                <div class="card">
+                    <i data-lucide="calendar" style="color: var(--primary); margin-bottom: 1.5rem;"></i>
+                    <h3 style="margin-bottom: 1rem;">Organizo lehtë</h3>
+                    <p style="color: var(--text-gray);">Krijo eventin tend në më pak se 2 minuta.</p>
+                </div>
+                <div class="card">
+                    <i data-lucide="trending-up" style="color: var(--primary); margin-bottom: 1.5rem;"></i>
+                    <h3 style="margin-bottom: 1rem;">Rrit komunitetin</h3>
+                    <p style="color: var(--text-gray);">Ndiq rritjen dhe interesin e pjesëmarrësve në kohë reale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 5rem 0; text-align: center; border-top: 1px solid var(--border-white);">
+        <div class="container">
+            <img src="assets/images/logo.png" alt="NextMeet" style="height: 35px; margin-bottom: 2rem;">
+            <p style="color: var(--text-gray); font-size: 0.9rem;">&copy; 2025 NextMeet Te gjitha te drejtat e
+                rezervuara.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

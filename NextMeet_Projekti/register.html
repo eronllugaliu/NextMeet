@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <!-- Meta të dhënat dhe titulli -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regjistrohu - NextMeet</title>
+
+    <!-- Lidhjet me burimet e jashtme -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Stilimi i faqes dhe kartës së regjistrimit */
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .auth-card {
+            width: 100%;
+            max-width: 400px;
+            background-color: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 2rem;
+            border: 1px solid var(--border-white);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            z-index: 10;
+        }
+
+        .auth-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .auth-title {
+            font-size: 1.875rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .auth-subtitle {
+            color: var(--text-gray);
+            font-size: 1rem;
+        }
+
+        /* Stilimi i fushave të inputit me ikona */
+        .input-icon-wrapper {
+            position: relative;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6b7280;
+            width: 1.25rem;
+            height: 1.25rem;
+        }
+
+        .form-input-with-icon {
+            padding-left: 3rem;
+        }
+
+        /* Dekorimet e sfondit */
+        .blob {
+            position: absolute;
+            z-index: -1;
+            filter: blur(120px);
+            border-radius: 50%;
+        }
+
+        .blob-1 {
+            top: 10%;
+            left: 10%;
+            width: 20rem;
+            height: 20rem;
+            background: rgba(249, 115, 22, 0.1);
+        }
+
+        .blob-2 {
+            bottom: 10%;
+            right: 10%;
+            width: 20rem;
+            height: 20rem;
+            background: rgba(147, 51, 234, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <!-- Karta kryesore e regjistrimit -->
+    <div class="auth-card">
+        <div class="auth-header">
+            <a href="index.html" class="logo" style="justify-content: center; margin-bottom: 2rem;">
+                <img src="assets/images/logo.png" alt="NextMeet" style="height: 50px;">
+            </a>
+            <h2 class="auth-title">Krijo Llogari</h2>
+            <p class="auth-subtitle">Bashkohu me komunitetin tonë sot</p>
+        </div>
+
+        <!-- Forma e regjistrimit me ridrejtim simulues -->
+        <form onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
+            <div class="form-group">
+                <label class="form-label">Emri i Plotë</label>
+                <div class="input-icon-wrapper">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" required class="form-input form-input-with-icon" placeholder="Emri Mbiemri">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <div class="input-icon-wrapper">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" required class="form-input form-input-with-icon"
+                        placeholder="emri@shembull.com">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Fjalëkalimi</label>
+                <div class="input-icon-wrapper">
+                    <i data-lucide="lock" class="input-icon"></i>
+                    <input type="password" required class="form-input form-input-with-icon" placeholder="••••••••">
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary"
+                style="width: 100%; height: 3.5rem; justify-content: center; font-size: 1.125rem; margin-top: 1rem;">
+                Regjistrohu
+            </button>
+        </form>
+
+        <!-- Linku për hyrje nëse përdoruesi ka llogari -->
+        <div
+            style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border-white); text-align: center;">
+            <p style="color: var(--text-gray); font-size: 0.875rem;">
+                Ke llogari tashmë? <a href="login.html"
+                    style="color: var(--primary); font-weight: bold; text-decoration: none;">Hyr këtu</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

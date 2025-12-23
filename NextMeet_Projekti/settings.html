@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <!-- Meta të dhënat dhe titulli i faqes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cilësimet - NextMeet</title>
+
+    <!-- Lidhjet me fontet dhe stilimet kryesore -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigacioni i sipërm -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="NextMeet" style="height: 45px;">
+                </a>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div
+                        style="height: 40px; width: 40px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        Eron</div>
+                    <span style="font-weight: 500;">Përdorues</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menyja anësore -->
+    <div class="sidebar">
+        <div style="padding: 1rem 0;">
+            <a href="dashboard.html" class="sidebar-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span class="sidebar-text">Paneli Kryesor</span>
+            </a>
+            <a href="create-event.html" class="sidebar-link">
+                <i data-lucide="plus-circle"></i>
+                <span class="sidebar-text">Krijo Event</span>
+            </a>
+            <a href="categories.html" class="sidebar-link">
+                <i data-lucide="compass"></i>
+                <span class="sidebar-text">Shiko Eventet</span>
+            </a>
+            <a href="my-events.html" class="sidebar-link">
+                <i data-lucide="calendar"></i>
+                <span class="sidebar-text">Eventet e Mia</span>
+            </a>
+            <a href="my-tickets.html" class="sidebar-link">
+                <i data-lucide="ticket"></i>
+                <span class="sidebar-text">Biletat</span>
+            </a>
+            <a href="social.html" class="sidebar-link">
+                <i data-lucide="users"></i>
+                <span class="sidebar-text">Komuniteti</span>
+            </a>
+            <a href="analytics.html" class="sidebar-link">
+                <i data-lucide="bar-chart-3"></i>
+                <span class="sidebar-text">Analitika</span>
+            </a>
+            <a href="settings.html" class="sidebar-link active">
+                <i data-lucide="settings"></i>
+                <span class="sidebar-text">Cilësimet</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Përmbajtja kryesore e cilësimeve -->
+    <main class="main-content">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="margin-bottom: 2rem;">
+                <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Cilësimet</h1>
+                <p style="color: var(--text-gray);">Menaxho profilin dhe preferencat e tua</p>
+            </div>
+
+            <!-- Karta e informacioneve personale -->
+            <div class="card" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1.5rem;">Informacionet Personale</h3>
+                <form onsubmit="event.preventDefault(); alert('Ndryshimet u ruajtën!');">
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label class="form-label">Emri i Plotë</label>
+                            <input type="text" value="Përdorues Test" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" value="user@example.com" required class="form-input">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Ruaj Ndryshimet</button>
+                </form>
+            </div>
+
+            <!-- Seksioni i rrezikut për fshirjen e llogarisë -->
+            <div class="card" style="border-color: rgba(239, 68, 68, 0.2);">
+                <h3 style="color: #ef4444; margin-bottom: 1rem;">Zona e Rrezikut</h3>
+                <p style="color: var(--text-gray); font-size: 0.875rem; margin-bottom: 1.5rem;">Fshirja e llogarisë
+                    është e përhershme.</p>
+                <button onclick="if(confirm('A jeni i sigurt?')) alert('Llogaria u fshi')" class="btn btn-outline"
+                    style="color: #ef4444; border-color: rgba(239, 68, 68, 0.2);">
+                    <i data-lucide="trash-2" style="width: 16px;"></i> Fshi Llogarinë
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

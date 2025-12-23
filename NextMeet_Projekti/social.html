@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <!-- Meta të dhënat dhe titulli i faqes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komuniteti - NextMeet</title>
+
+    <!-- Lidhjet me fontet dhe stilimet kryesore -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigacioni i sipërm -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="NextMeet" style="height: 45px;">
+                </a>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div
+                        style="height: 40px; width: 40px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        Eron</div>
+                    <span style="font-weight: 500;">Përdorues</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menyja anësore -->
+    <div class="sidebar">
+        <div style="padding: 1rem 0;">
+            <a href="dashboard.html" class="sidebar-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span class="sidebar-text">Paneli Kryesor</span>
+            </a>
+            <a href="create-event.html" class="sidebar-link">
+                <i data-lucide="plus-circle"></i>
+                <span class="sidebar-text">Krijo Event</span>
+            </a>
+            <a href="categories.html" class="sidebar-link">
+                <i data-lucide="compass"></i>
+                <span class="sidebar-text">Shiko Eventet</span>
+            </a>
+            <a href="my-events.html" class="sidebar-link">
+                <i data-lucide="calendar"></i>
+                <span class="sidebar-text">Eventet e Mia</span>
+            </a>
+            <a href="my-tickets.html" class="sidebar-link">
+                <i data-lucide="ticket"></i>
+                <span class="sidebar-text">Biletat</span>
+            </a>
+            <a href="social.html" class="sidebar-link active">
+                <i data-lucide="users"></i>
+                <span class="sidebar-text">Komuniteti</span>
+            </a>
+            <a href="analytics.html" class="sidebar-link">
+                <i data-lucide="bar-chart-3"></i>
+                <span class="sidebar-text">Analitika</span>
+            </a>
+            <a href="settings.html" class="sidebar-link">
+                <i data-lucide="settings"></i>
+                <span class="sidebar-text">Cilësimet</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Përmbajtja kryesore e komunitetit -->
+    <main class="main-content">
+        <div style="margin-bottom: 2rem;">
+            <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Komuniteti</h1>
+            <p style="color: var(--text-gray);">Lidhu me organizatorë dhe pjesëmarrës të tjerë</p>
+        </div>
+
+        <!-- Layout me dy kolona: Postimet dhe Sugjerimet -->
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
+            <!-- Kolona e postimeve të fundit -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div class="card">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div
+                            style="height: 48px; width: 48px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                            A</div>
+                        <div>
+                            <h4 style="font-weight: bold;">Agon Berisha</h4>
+                            <p style="font-size: 0.75rem; color: var(--text-gray);">Para 1 ore</p>
+                        </div>
+                    </div>
+                    <p style="color: #d1d5db; margin-bottom: 1.5rem;">Sapo përfunduam organizimin e "Rock Night".
+                        Faleminderit të gjithëve!</p>
+                    <div
+                        style="display: flex; gap: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-white);">
+                        <button class="btn-outline"
+                            style="border: none; background: transparent; display: flex; align-items: center; gap: 0.5rem; color: var(--text-gray); cursor: pointer;">
+                            <i data-lucide="heart" style="width: 18px;"></i> 24
+                        </button>
+                        <button class="btn-outline"
+                            style="border: none; background: transparent; display: flex; align-items: center; gap: 0.5rem; color: var(--text-gray); cursor: pointer;">
+                            <i data-lucide="message-square" style="width: 18px;"></i> 5
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolona anësore me sugjerime për ndjekje -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div class="card">
+                    <h3 style="font-size: 1.125rem; margin-bottom: 1.5rem;">Sugjerime</h3>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <div style="display: flex; align-items: center; justify-content: space-between;">
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <div
+                                    style="height: 32px; width: 32px; border-radius: 50%; background-color: #3b82f6; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: bold;">
+                                    E</div>
+                                <span style="font-size: 0.875rem;">Era Hoxha</span>
+                            </div>
+                            <button
+                                style="color: var(--primary); background: transparent; border: none; font-weight: bold; font-size: 0.75rem; cursor: pointer;">Ndjek</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
